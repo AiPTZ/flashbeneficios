@@ -47,6 +47,14 @@
 **/.pnpm-store/
 **/*.tsbuild*
 
+# Next.js
+.next/
+out/
+
+# Local agent/preview artifacts
+.agents/
+.monkeycode-tmp-files/
+
 # Python
 **/__pycache__/
 *.py[cod]
